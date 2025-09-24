@@ -1,0 +1,198 @@
+.dpflex{
+    display: flex;
+}
+
+.acenter{
+    align-items: center;
+}
+
+.jcenter {
+    justify-content: center;
+}
+
+
+.bd_radius {
+    border-radius: 10px;
+}
+
+#id_card {
+    height: 59rem;
+    width: 30rem;
+    background-image: url("../img/blue_bg.png");
+    border-radius: 30px;
+}
+
+#cl_border{
+    background-color: white;
+    width: 220px;
+    height: 270px;
+}
+
+.size_2{
+    width: 40%;
+}
+
+.size_1{
+    width: 60%;
+}
+
+.header {
+    margin-left: 15px;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+    font-style: normal;
+    line-height: 5px;
+    color: rgb(15, 15, 70);
+}
+
+.btnSubmit {
+    margin-top: 10px;
+    width: 100px;
+    height: 40px;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bolder;
+    font-size: 20px;
+    background-color: orange;
+    border-color: orange;
+    border-radius: 5px;
+    color: white;
+}
+
+#img_holder {
+    background-color: white;
+    width: 200px;
+    height: 250px;
+    background-image: url("https://media.istockphoto.com/id/1386479313/photo/happy-millennial-afro-american-business-woman-posing-isolated-on-white.jpg?s=612x612&w=0&k=20&c=8ssXDNTp1XAPan8Bg6mJRwG7EXHshFO5o0v9SIj96nY=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.profImg {
+    width: 200px;
+    height: 200px;
+}
+
+.card_title {
+    color: white;
+    font-size: 4em;
+    text-wrap: wrap;
+}
+
+.garp{
+    gap: 20px;
+}
+
+.top_id{
+    width: 100%;
+    gap: 20px;
+}
+
+.mt-20 {
+    margin-top: 30px;
+}
+
+.tbl_container {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 9rem auto;
+    grid-template-rows: auto 30px 30px 30px;
+    gap: 2px;
+}
+
+.text_color{
+    color: white;
+}
+
+.name_format {
+    font-size: 4rem;
+    /* text-align: center; */
+    margin: 15px 0;
+}
+
+.textF{
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+.ml{
+    margin-left: 40px;
+}
+
+.qrcode{
+    justify-content: right;
+    margin-right: 50px;
+    margin-top: 60px;
+}
+
+.text_font{
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bolder;
+    font-style: normal;
+}
+
+.chakra-petch-bold {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: bolder;
+  font-style: normal;
+  margin: 0;
+  line-height: 60px;
+}
+
+fieldset{
+    width: fit-content;
+    border: none;
+}
+
+.flex_wrap{
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+legend{
+    margin-top: 10px;
+}
+
+input, select{
+    margin-top: 5px;
+    width: 30rem;
+    height: 2rem;
+    padding-left: 10px;
+    /* border-radius: 10px; */
+    /* border: none; */
+    /* box-shadow: 0 12px 12px rgba(0, 0, 0, 0.3); */
+}
+
+#history{
+    display: flex;
+}
+
+.holder{
+    height: 170px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 6px 10px 12px rgba(0, 0, 0, 0.3);
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bolder;
+    font-style: normal;
+    font-size: 25px;
+    overflow-wrap: break-word;
+    white-space: normal;
+    margin: 20px;
+}
+
+#id_card {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#id_card.show {
+    display: block;
+    opacity: 1;
+}

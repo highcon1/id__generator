@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="id-card generation" />
+    <link rel="stylesheet" href="./styles/custom.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>ID CARD GENERATOR</title>
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <h1>ID CARD GENERATOR</h1>
+        <p>We will give you the fresh start you so desire</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="dpflex garp">
+        <div class="size_1">
+          <div>
+            <!-- Title of the form -->
+          </div>
+
+          <div>
+            <!-- form details -->
+            <form
+              name="personsDetailForm"
+              action=""
+              onsubmit="return validateData(event)"
+            >
+              <fieldset name="perSection" class="dpflex flex_wrap">
+                <legend>Personal Details</legend>
+                <legend>First Name</legend>
+                <input
+                  id="fName"
+                  name="firstName"
+                  type="name"
+                  placeholder="Enter first name..."
+                  required
+                />
+
+                <legend>Last Name</legend>
+                <input
+                  id="lName"
+                  name="lastName"
+                  placeholder="Enter last name..."
+                  type="text"
+                  required
+                />
+
+                <legend>Gender</legend>
+                <select name="gender" id="Gender">
+                  <!-- <option value="">Male</option>
+                                <option value="">Female</option> -->
+                </select>
+
+                <legend>Date of birth</legend>
+                <input type="date" name="birthDate" id="birthDated" />
+
+                <legend>Home Address</legend>
+                <input
+                  type="text"
+                  name="address"
+                  id="addres"
+                  placeholder="Enter your address..."
+                />
+
+                <legend>Telephone</legend>
+                <input
+                  type="tel"
+                  name="phoneNumber"
+                  id="phoneNo"
+                  placeholder="08X-XXX-XX-XXXX"
+                />
+
+                <legend>Country</legend>
+                <!-- <input type="text" name="nationality" id=""> -->
+                <select name="nationality" id="Nationality"></select>
+
+                <legend>Picture</legend>
+                <input
+                  type="url"
+                  name="pictureUrl"
+                  id="picUrl"
+                  placeholder="enter the link to your picture"
+                />
+                <!-- <input type="file" name="" id="" /> -->
+
+                <div>
+                  <!-- <button type="reset">Clear</button> -->
+                  <button class="btnSubmit" type="submit">Submit</button>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+
+        <div class="size_2">
+          <!-- view panel -->
+          <div id="id_card">
+            <div class="dpflex top_id jcenter acenter">
+              <div
+                id="cl_border"
+                class="dpflex acenter jcenter bd_radius mt-20"
+              >
+                <div id="img_holder" class="bd_radius dpflex jcenter acenter">
+                  <!-- <img class="profImg" src="https://media.istockphoto.com/id/1386479313/photo/happy-millennial-afro-american-business-woman-posing-isolated-on-white.jpg?s=612x612&w=0&k=20&c=8ssXDNTp1XAPan8Bg6mJRwG7EXHshFO5o0v9SIj96nY=" alt="" srcset=""> -->
+                </div>
+              </div>
+              <div class="mt-20 size_2">
+                <h2 class="chakra-petch-bold card_title">ID CARD</h2>
+              </div>
+            </div>
+            <h3 id="c_name" class="text_color ml name_format text_font">
+              
+            </h3>
+            <div class="ml">
+              <div class="tbl_container text_color text_font">
+                <h3>Address</h3>
+                <h3 id="c_address" class="textF"></h3>
+                <h3>Country</h3>
+                <h3 id="c_country"></h3>
+                <h3>Gender</h3>
+                <h3 id="c_gender"></h3>
+                <h3>D.O.B</h3>
+                <h3 id="c_dob"></h3>
+              </div>
+            </div>
+
+            <div class="dpflex qrcode">
+              <!-- qrcode -->
+              <canvas id="qrcodeGen"> </canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div id="history">
+        <!-- history of past generated id card -->
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>
